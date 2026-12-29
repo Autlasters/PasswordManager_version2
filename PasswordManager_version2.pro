@@ -8,13 +8,19 @@ CONFIG += c++17
 
 SOURCES += \
     main.cpp \
-    mainwindow.cpp
+    mainwindow.cpp \
+    passwordentry.cpp \
+    passwordgenerator.cpp
 
 HEADERS += \
-    mainwindow.h
+    mainwindow.h \
+    passwordentry.h \
+    passwordgenerator.h
 
 FORMS += \
-    mainwindow.ui
+    mainwindow.ui \
+    addobject.ui \
+    editobject.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
